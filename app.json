@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "LinguaOS",
+    "slug": "LinguaOS",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#121212"
+    },
+    "android": {
+      "package": "com.anonymous.linguaos"
+    }
+  }
+}
